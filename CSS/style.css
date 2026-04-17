@@ -53,17 +53,19 @@ nav ul {
     border: 1px solid #ffc500;
     margin: 0.3rem 0 0 0.6rem;
     border-radius: 0 0 16px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
 
 
 .right img {
     width: 33%;
-    float: left;
-    margin: calc(1% / 6);
 }
 
 .right h2 {
     text-align: center;
+    width: 100%;
 }
 
 .far-galaxy {
