@@ -55,12 +55,13 @@ nav ul {
     border-radius: 0 0 16px 16px;
 }
 
-.right table {
-    width: 100%;
-}
 
 .right img {
-    width: 100%;
+    width: 32.6%;
+}
+
+.right h2 {
+    text-align: center;
 }
 
 .far-galaxy {
