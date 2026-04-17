@@ -57,7 +57,9 @@ nav ul {
 
 
 .right img {
-    width: 32.6%;
+    width: 33%;
+    float: left;
+    margin: calc(1% / 6);
 }
 
 .right h2 {
